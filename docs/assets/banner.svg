@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101216"/>
+      <stop offset="1" stop-color="#1a1d24"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f7cff"/>
+      <stop offset="1" stop-color="#2dd4a7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <!-- pulse line -->
+  <polyline points="80,260 240,260 280,180 320,340 360,260 520,260 560,200 600,320 640,260 820,260 860,140 900,300 940,260 1120,260"
+    fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <!-- status dots -->
+  <circle cx="240" cy="260" r="9" fill="#2dd4a7"/>
+  <circle cx="640" cy="260" r="9" fill="#f2555a"/>
+  <circle cx="1120" cy="260" r="9" fill="#2dd4a7"/>
+  <!-- title -->
+  <text x="80" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="700" fill="#e8e6e1">Uptime Monitor</text>
+  <text x="80" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#8b909c">Check your sites every few seconds — see what breaks.</text>
+  <!-- badges -->
+  <g font-family="ui-monospace, monospace" font-size="18">
+    <rect x="80" y="320" width="110" height="36" rx="18" fill="#23304d"/>
+    <text x="135" y="344" fill="#6a91ff" text-anchor="middle">TypeScript</text>
+    <rect x="205" y="320" width="90" height="36" rx="18" fill="#23304d"/>
+    <text x="250" y="344" fill="#6a91ff" text-anchor="middle">Vitest</text>
+    <rect x="310" y="320" width="120" height="36" rx="18" fill="#23304d"/>
+    <text x="370" y="344" fill="#6a91ff" text-anchor="middle">Node + React</text>
+  </g>
+</svg>
