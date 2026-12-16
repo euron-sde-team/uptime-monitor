@@ -8,7 +8,7 @@ const PORT = 5176;
 const API = "http://localhost:3017";
 const BIN = "/Users/aashishjha/Library/Caches/ms-playwright/chromium-1248/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing";
 const CDP = 9376;
-const OUT = "/Users/aashishjha/Desktop/Euron-code-projects/euron-uptime-monitor/docs/assets/screenshots/";
+const OUT = "/Users/aashishjha/Desktop/Euron-code-projects/uptime-monitor/docs/assets/screenshots/";
 await mkdir(OUT, { recursive: true });
 
 // --- reset: delete every existing site via the API ---

@@ -88,7 +88,7 @@ export async function probe(
       method: "GET",
       redirect: "follow",
       signal: ctrl.signal,
-      headers: { "User-Agent": "euron-uptime-monitor/1.0" },
+      headers: { "User-Agent": "uptime-monitor/1.0" },
     });
     clearTimeout(timer);
     return {

@@ -1,4 +1,4 @@
-# euron-uptime-monitor
+# uptime-monitor
 
 Check your sites every few seconds — see what breaks.
 
