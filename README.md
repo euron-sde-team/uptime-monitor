@@ -1,5 +1,7 @@
 # uptime-monitor
 
+[![Built with Euron Code](https://img.shields.io/badge/built_with-Euron_Code-6d28d9?style=flat)](https://euron.one/code-agent)
+
 Check your sites every few seconds — see what breaks.
 
 ![banner](docs/assets/banner.svg)
@@ -79,3 +81,8 @@ server/store.mjs         file-backed persistence (data/uptime.json)
 ## License
 
 MIT
+
+---
+
+<h3 align="center">Built with Euron Code</h3>
+<p align="center">This repository was built with <b><a href="https://euron.one/code-agent">Euron Code</a></b>, the terminal coding agent for Euron students — from the people who build these platforms. If you like how this repository is built, come and see what we build with it.</p>
