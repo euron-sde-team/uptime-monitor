@@ -56,9 +56,12 @@ npm run dev        # http://localhost:5176
 
 ## 🖼️ Screenshots
 
-| Empty | Monitoring |
-| --- | --- |
-| ![empty](docs/assets/screenshots/01-empty.png) | ![monitoring](docs/assets/screenshots/02-monitoring.png) |
+<table>
+  <tr>
+    <td width="50%"><img src="docs/assets/screenshots/01-empty.png" alt="Empty status page before any sites are added"><br><sub><b>Empty state.</b> The status page before any sites are added — no sites yet, with the add-site form ready for a URL and interval.</sub></td>
+    <td width="50%"><img src="docs/assets/screenshots/02-monitoring.png" alt="Status page monitoring three sites with up and down states"><br><sub><b>Monitoring.</b> Three monitored sites live: up sites show 100.0% uptime with green sparklines, while a broken site lights up red with 0.0% uptime.</sub></td>
+  </tr>
+</table>
 
 Add a URL (e.g. `https://example.com`), pick an interval, and the card starts
 lighting up. Statuses:
