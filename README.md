@@ -117,6 +117,13 @@ the exact code the browser tests runs in production.
 
 Full architecture document → [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
+### Design decisions
+
+- **TypeScript core bundled in-memory** — the server bundles the TypeScript core (`src/lib/monitor.ts`, `src/lib/status.ts`) with esbuild at startup. The exact code the browser tests runs in production; no separate build step.
+- **Client-side polling** — the frontend polls the server every 3s and derives status badges, uptime % and sparklines from the same `computeStatus` logic the tests exercise. No WebSocket, no server-push; simple HTTP polling.
+- **JSON-file store** — `data/uptime.json` persists sites and check history across restarts. No database setup needed; just delete the file to reset.
+- **Deterministic checks** — the server pings each site with a configurable interval (default 60s) and records success/failure + response time. The frontend shows the last 20 checks as a sparkline; history is capped to keep the JSON file small.
+
 <h3 align="center">Built with Euron Code</h3>
 
 <p align="center">This repository was built with <b><a href="https://euron.one/code-agent">Euron Code</a></b>, the terminal coding agent for Euron students — from the people who build these platforms. If you like how this repository is built, come and see what we build with it.</p>
